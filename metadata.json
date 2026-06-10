@@ -1,0 +1,6 @@
+{
+  "name": "Justitia Partners",
+  "description": "Solusi teknologi hukum terintegrasi untuk Bisnis, UMKM, dan Konsultan Hukum di Indonesia, dilengkapi JUSTITIA AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
